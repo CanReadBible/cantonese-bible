@@ -4,7 +4,7 @@
 
 [閱讀主版](https://canread.bible/) · [閱讀天主教版](https://canread.bible/catholic/) · [閱讀次經](https://canread.bible/apocrypha/) · [公開資料及 API](https://canread.bible/data/)
 
-## 2026 年 12 月 29 日首發
+## 2026 年 12 月 30 日更新
 
 [更新日誌及逐卷統計](CHANGELOG.md) · [翻譯原則增補](https://github.com/CanReadBible/translation-methodology) · [下載全部檔案](https://github.com/CanReadBible/cantonese-bible/archive/refs/heads/main.zip) · [SHA-256 校驗值](SHA256SUMS)
 
@@ -22,7 +22,7 @@
 - 主版及次經用 `verse`。天主教版保留思高章節編排，用 `display_label` 顯示節號，用 `id` 對照修訂。合節、缺底本及跳號記錄保留原有狀態。
 - 馬可福音／馬爾谷福音第 16 章嘅無節號短結尾存放喺 `unnumberedSegments`，按 `beforeVerse` 定位。
 - 主版譯註逐章、天主教版譯註逐卷收錄。次經附帶各分部嘅完整 Markdown，保留題記及來源說明。
-- `changes-*.jsonl` 每行一筆修訂，`Hant` 及 `Hans` 各有 `before` 同 `after` 欄位。
+- `changes-*.jsonl` 每行一筆修訂，`Hant` 及 `Hans` 各有 `before` 同 `after` 欄位。首發記錄無日期，之後嘅修訂按次序附加，用 `date` 標明日期。
 
 ## 授權與引用
 
